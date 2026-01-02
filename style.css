@@ -1,0 +1,18 @@
+.header-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    gap: 20px;
+}
+
+.image-1{
+     background-image: url(./image-2.jpg);
+}
+.essay-1{
+     background-color: skyblue;
+}
+
+body{
+    background-color: aliceblue;
+}
